@@ -1,0 +1,58 @@
+<!-- Intent: animated Everyome feature card for the GitHub profile, in Everyome's own default branding (Growth rings · Entacmaea dark),
+     deliberately distinct from the profile's gothic theme so the brand stands out. Rings turn, tagline types, suites light up. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" role="img" aria-label="Everyome: every -ome, for everyone. A free, open-source platform for omics analysis with a point-and-click interface and every setting in reach. Suites: DNA, RNA, single cell, spatial, protein, phylogenetics.">
+  <defs>
+    <radialGradient id="gGreen" cx="0" cy="0" r="1" gradientTransform="translate(0 0) scale(520 260)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6FA64C" stop-opacity=".26"/><stop offset="1" stop-color="#6FA64C" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gPink" cx="0" cy="0" r="1" gradientTransform="translate(900 290) scale(520 260)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E8768E" stop-opacity=".28"/><stop offset="1" stop-color="#E8768E" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="typeClip"><rect x="300" y="118" width="0" height="34"><animate attributeName="width" values="0;0;520;520;0" keyTimes="0;.06;.3;.92;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <style>
+      .mono{font-family:"JetBrains Mono","SF Mono",Menlo,Consolas,monospace}
+      .brand{font-family:Quicksand,Nunito,"Avenir Next","Segoe UI",Helvetica,Arial,sans-serif}
+      .r1{animation:spin 40s linear infinite}.r2{animation:spin 28s linear infinite reverse}
+      .r3{animation:spin 18s linear infinite}.r4{animation:spin 10s linear infinite reverse}
+      .r1,.r2,.r3,.r4{transform-origin:50px 50px}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      .chip{opacity:.2;animation:lit 12s ease-in-out infinite}
+      @keyframes lit{0%,30%{opacity:.2}36%,90%{opacity:1}100%{opacity:.2}}
+      .c2{animation-delay:.35s}.c3{animation-delay:.7s}.c4{animation-delay:1.05s}.c5{animation-delay:1.4s}.c6{animation-delay:1.75s}.c7{animation-delay:2.1s}
+      .cur{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+
+  <rect width="900" height="290" rx="16" fill="#261A1F"/>
+  <rect width="900" height="290" rx="16" fill="url(#gGreen)"/>
+  <rect width="900" height="290" rx="16" fill="url(#gPink)"/>
+  <rect x=".75" y=".75" width="898.5" height="288.5" rx="16" fill="none" stroke="#E8768E" stroke-opacity=".6" stroke-width="1.5"/>
+
+  <!-- Growth-rings mark (Entacmaea dark), each ring turning at its own speed -->
+  <g transform="translate(60 55) scale(1.8)">
+    <path class="r1" d="M76.05 28.15 A34 34 0 1 1 23.95 28.15" fill="none" stroke="#e8768e" stroke-width="5" stroke-linecap="round"/>
+    <path class="r2" d="M74.15 43.53 A25 25 0 1 1 39.43 27.34" fill="none" stroke="#ca827d" stroke-width="5" stroke-linecap="round"/>
+    <path class="r3" d="M65.76 52.78 A16 16 0 1 1 50 34" fill="none" stroke="#ab8e6d" stroke-width="5" stroke-linecap="round"/>
+    <path class="r4" d="M55.73 54.02 A7 7 0 1 1 52.96 43.66" fill="none" stroke="#8d9a5c" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Wordmark + kicker -->
+  <text x="300" y="58" class="brand" font-size="11.5" font-weight="700" letter-spacing="3" fill="#6FA64C">FLAGSHIP PROJECT · CREATOR &amp; LEAD DEVELOPER</text>
+  <text x="298" y="108" class="mono" font-size="50" font-weight="800"><tspan fill="#FBF6F2">every</tspan><tspan fill="#E8768E">ome</tspan></text>
+
+  <!-- Typed tagline -->
+  <g clip-path="url(#typeClip)">
+    <text x="300" y="142" class="brand" font-size="23" font-weight="700" fill="#E8768E">Every -ome, for everyone.</text>
+  </g>
+  <text x="300" y="176" class="brand" font-size="15" fill="#B5ADAD">Free, open-source omics analysis. Point-and-click, every setting in reach,</text>
+  <text x="300" y="196" class="brand" font-size="15" fill="#B5ADAD">runs on your laptop or your own HPC. Learn as you explore.</text>
+
+  <!-- Suites lighting up in sequence (alternating Everyome green / pink) -->
+  <g class="brand" font-size="12.5" font-weight="700">
+    <g class="chip"><rect x="300" y="218" width="48" height="24" rx="12" fill="#6FA64C" fill-opacity=".18"/><text x="324" y="234" text-anchor="middle" fill="#A6D486">DNA</text></g>
+    <g class="chip c2"><rect x="356" y="218" width="48" height="24" rx="12" fill="#E8768E" fill-opacity=".18"/><text x="380" y="234" text-anchor="middle" fill="#F4A9B8">RNA</text></g>
+    <g class="chip c3"><rect x="412" y="218" width="94" height="24" rx="12" fill="#6FA64C" fill-opacity=".18"/><text x="459" y="234" text-anchor="middle" fill="#A6D486">single cell</text></g>
+    <g class="chip c4"><rect x="514" y="218" width="70" height="24" rx="12" fill="#E8768E" fill-opacity=".18"/><text x="549" y="234" text-anchor="middle" fill="#F4A9B8">spatial</text></g>
+    <g class="chip c5"><rect x="592" y="218" width="70" height="24" rx="12" fill="#6FA64C" fill-opacity=".18"/><text x="627" y="234" text-anchor="middle" fill="#A6D486">protein</text></g>
+    <g class="chip c6"><rect x="670" y="218" width="114" height="24" rx="12" fill="#E8768E" fill-opacity=".18"/><text x="727" y="234" text-anchor="middle" fill="#F4A9B8">phylogenetics</text></g>
+    <g class="chip c7"><rect x="792" y="218" width="78" height="24" rx="12" fill="#E8768E"/><text x="831" y="234" text-anchor="middle" fill="#261A1F">GPL-3.0</text></g>
+  </g>
+  <text x="300" y="270" class="mono" font-size="12" fill="#9B9393">❯ github.com/Everyome/everyome<tspan class="cur" fill="#E8768E"> ▌</tspan></text>
+</svg>

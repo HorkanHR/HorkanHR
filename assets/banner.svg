@@ -1,0 +1,42 @@
+<!-- Intent: B4 "Rose phosphor" profile banner. GitHub shows SVGs via <img>, so everything (fonts, scanlines, cursor blink) is self-contained; no external resources. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Dr Helen R. Horkan. Stem cells, regeneration and genome evolution in cnidarians. Stowers Institute; Wellcome Early-Career Award.">
+  <defs>
+    <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" fill-opacity=".03"/></pattern>
+    <filter id="glowRose" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feFlood flood-color="#A83B50" flood-opacity=".9"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glowGold" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feFlood flood-color="#C2A24A" flood-opacity=".6"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="termShadow" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#A83B50" flood-opacity=".3"/></filter>
+    <style>
+      .serif{font-family:Didot,"Bodoni 72","Playfair Display",Georgia,serif;font-style:italic}
+      .sans{font-family:Optima,"Gill Sans","Helvetica Neue",Helvetica,sans-serif;letter-spacing:3px}
+      .mono{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:14px}
+      .cur{animation:blink 1.1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+
+  <rect width="900" height="300" rx="12" fill="#0E0A0C"/>
+  <rect width="900" height="300" rx="12" fill="url(#scan)"/>
+
+  <!-- Left: name block -->
+  <text x="44" y="78" class="sans" font-size="11" fill="#C25468">EVOLUTIONARY CELL &amp; GENOME BIOLOGY</text>
+  <text x="44" y="138" class="serif" font-size="52" fill="#E9DFC9">Helen R.</text>
+  <text x="44" y="196" class="serif" font-size="52" fill="#E79AA6" filter="url(#glowRose)">Horkan</text>
+  <text x="44" y="238" font-family="Georgia,serif" font-size="16" fill="#B8AC94">Stem cells, regeneration &amp; genome evolution</text>
+  <text x="44" y="262" font-family="Georgia,serif" font-size="16" fill="#B8AC94">in cnidarians · Stowers Institute · Wellcome ECA</text>
+
+  <!-- Right: terminal window -->
+  <g transform="translate(440,46)" filter="url(#termShadow)">
+    <rect width="420" height="208" rx="10" fill="#140F12" stroke="#4a1c28"/>
+    <path d="M0 10a10 10 0 0 1 10-10h400a10 10 0 0 1 10 10v22H0z" fill="#1B1418"/>
+    <circle cx="18" cy="16" r="5.5" fill="#A83B50"/><circle cx="36" cy="16" r="5.5" fill="#4a1c28"/><circle cx="54" cy="16" r="5.5" fill="#4a1c28"/>
+    <text x="72" y="20" class="mono" font-size="11" fill="#7d7268">~/helen — zsh</text>
+    <g class="mono">
+      <text x="18" y="62"><tspan fill="#E79AA6">❯</tspan> <tspan fill="#DFC684" filter="url(#glowGold)">ls ./organisms</tspan></text>
+      <text x="18" y="84" fill="#E9DFC9">Hydractinia/  Nematostella/  Podocoryna/</text>
+      <text x="18" y="114"><tspan fill="#E79AA6">❯</tspan> <tspan fill="#DFC684" filter="url(#glowGold)">cat ./funding.txt</tspan></text>
+      <text x="18" y="136" fill="#E9DFC9">Wellcome Early-Career Award · 2026</text>
+      <text x="18" y="158" fill="#B8AC94">8 papers · 207 citations · h-index 7</text>
+      <text x="18" y="188"><tspan fill="#E79AA6">❯</tspan> <tspan class="cur" fill="#DFC684">▌</tspan></text>
+    </g>
+  </g>
+</svg>

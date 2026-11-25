@@ -1,0 +1,11 @@
+<!-- Intent: thin animated section divider: a rose-gold glint sliding along a faint rule. Transparent so it works on GitHub light and dark. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="18" viewBox="0 0 900 18" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="glint" x1="0" x2="1"><stop offset="0" stop-color="#A83B50" stop-opacity="0"/><stop offset=".5" stop-color="#E79AA6"/><stop offset="1" stop-color="#C2A24A" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x="0" y="8.5" width="900" height="1" fill="#A83B50" fill-opacity=".35"/>
+  <rect x="-160" y="7.5" width="160" height="3" rx="1.5" fill="url(#glint)">
+    <animate attributeName="x" values="-160;900" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="450" cy="9" r="3" fill="#C2A24A"/>
+</svg>

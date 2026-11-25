@@ -1,0 +1,72 @@
+<!-- Intent: animated "my history" timeline for the GitHub profile (dark theme). Six evenly spaced stops on one rose-to-gold thread,
+     every label below the line in readable sizes. The thread draws itself, each stop lights up as it arrives, Exeter pulses. Loops every 14 s. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="My history: Manchester, first-generation high school graduate. 2015 to 2019 Huddersfield, BSc Medical Genetics, First Class Honours. 2019 to 2024 Galway, PhD in Genomics Data Science. 2021 to 2022 Oxford Brookes, visiting researcher on the Hydractinia cell atlas. 2024 to present, Stowers Institute for Medical Research, Kansas City. Next: Exeter, Wellcome Early-Career Award Fellow.">
+  <defs>
+    <linearGradient id="thread" x1="0" x2="1"><stop offset="0" stop-color="#A83B50"/><stop offset=".75" stop-color="#E79AA6"/><stop offset="1" stop-color="#C2A24A"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" fill-opacity=".025"/></pattern>
+    <style>
+      .mono{font-family:"SF Mono",Menlo,Consolas,monospace}
+      .serif{font-family:Didot,"Bodoni 72","Playfair Display",Georgia,serif;font-style:italic}
+      .body{font-family:Georgia,"Iowan Old Style",Palatino,serif}
+      .sans{font-family:Optima,"Gill Sans","Helvetica Neue",Helvetica,sans-serif;letter-spacing:2.6px}
+    </style>
+  </defs>
+  <rect width="900" height="230" rx="14" fill="#0E0A0C"/>
+  <rect width="900" height="230" rx="14" fill="url(#scan)"/>
+  <text x="40" y="38" class="sans" font-size="11" fill="#C25468">MY HISTORY · ❯ git log --reverse</text>
+
+  <!-- faint full thread, then the animated bright one drawn over it -->
+  <path d="M90 100 H810" stroke="#2a1a20" stroke-width="2"/>
+  <path d="M90 100 H810" stroke="url(#thread)" stroke-width="2.5" pathLength="1000" stroke-dasharray="1000" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" values="1000;0;0;1000" keyTimes="0;.5;.9;.97" dur="14s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- six stops, x = 90 + i*144; year above the dot, place and two detail lines below -->
+  <g opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.02;.9;.95;1" dur="14s" repeatCount="indefinite"/>
+    <circle cx="90" cy="100" r="8" fill="#0E0A0C" stroke="#A83B50" stroke-width="2.5" filter="url(#glow)"/>
+    <text x="90" y="76" text-anchor="middle" class="mono" font-size="12" fill="#E79AA6">childhood</text>
+    <text x="90" y="140" text-anchor="middle" class="serif" font-size="21" fill="#E9DFC9">Manchester</text>
+    <text x="90" y="166" text-anchor="middle" class="body" font-size="13" fill="#B8AC94">First-generation</text>
+    <text x="90" y="184" text-anchor="middle" class="body" font-size="13" fill="#B8AC94">high school graduate</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.1;.12;.9;.95;1" dur="14s" repeatCount="indefinite"/>
+    <circle cx="234" cy="100" r="8" fill="#0E0A0C" stroke="#A83B50" stroke-width="2.5" filter="url(#glow)"/>
+    <text x="234" y="76" text-anchor="middle" class="mono" font-size="12" fill="#E79AA6">2015 – 2019</text>
+    <text x="234" y="140" text-anchor="middle" class="serif" font-size="21" fill="#E9DFC9">Huddersfield</text>
+    <text x="234" y="166" text-anchor="middle" class="body" font-size="13" fill="#B8AC94">BSc Medical Genetics</text>
+    <text x="234" y="184" text-anchor="middle" class="body" font-size="13" fill="#B8AC94">First Class Honours</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.2;.22;.9;.95;1" dur="14s" repeatCount="indefinite"/>
+    <circle cx="378" cy="100" r="8" fill="#0E0A0C" stroke="#A83B50" stroke-width="2.5" filter="url(#glow)"/>
+    <text x="378" y="76" text-anchor="middle" class="mono" font-size="12" fill="#E79AA6">2019 – 2024</text>
+    <text x="378" y="140" text-anchor="middle" class="serif" font-size="21" fill="#E9DFC9">Galway</text>
+    <text x="378" y="166" text-anchor="middle" class="body" font-size="13" fill="#B8AC94">PhD, Genomics</text>
+    <text x="378" y="184" text-anchor="middle" class="body" font-size="13" fill="#B8AC94">Data Science</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.3;.32;.9;.95;1" dur="14s" repeatCount="indefinite"/>
+    <circle cx="522" cy="100" r="8" fill="#0E0A0C" stroke="#A83B50" stroke-width="2.5" filter="url(#glow)"/>
+    <text x="522" y="76" text-anchor="middle" class="mono" font-size="12" fill="#E79AA6">2021 – 2022</text>
+    <text x="522" y="140" text-anchor="middle" class="serif" font-size="21" fill="#E9DFC9">Oxford Brookes</text>
+    <text x="522" y="166" text-anchor="middle" class="body" font-size="13" fill="#B8AC94">Visiting researcher,</text>
+    <text x="522" y="184" text-anchor="middle" class="body" font-size="13" fill="#B8AC94"><tspan font-style="italic">Hydractinia</tspan> cell atlas</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.4;.42;.9;.95;1" dur="14s" repeatCount="indefinite"/>
+    <circle cx="666" cy="100" r="8" fill="#0E0A0C" stroke="#E79AA6" stroke-width="2.5" filter="url(#glow)"/>
+    <text x="666" y="76" text-anchor="middle" class="mono" font-size="12" fill="#E79AA6">2024 – present</text>
+    <text x="666" y="140" text-anchor="middle" class="serif" font-size="21" fill="#E9DFC9">Kansas City</text>
+    <text x="666" y="166" text-anchor="middle" class="body" font-size="13" fill="#B8AC94">Stowers Institute for</text>
+    <text x="666" y="184" text-anchor="middle" class="body" font-size="13" fill="#B8AC94">Medical Research</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.5;.52;.9;.95;1" dur="14s" repeatCount="indefinite"/>
+    <circle cx="810" cy="100" r="12" fill="none" stroke="#C2A24A" stroke-width="2">
+      <animate attributeName="r" values="12;26" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".8;0" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="810" cy="100" r="9" fill="#C2A24A" filter="url(#glow)"/>
+    <text x="810" y="76" text-anchor="middle" class="mono" font-size="12" fill="#DFC684">next</text>
+    <text x="810" y="140" text-anchor="middle" class="serif" font-size="21" fill="#DFC684">Exeter</text>
+    <text x="810" y="166" text-anchor="middle" class="body" font-size="13" fill="#B8AC94">Wellcome Early-Career</text>
+    <text x="810" y="184" text-anchor="middle" class="body" font-size="13" fill="#B8AC94">Award Fellow</text>
+  </g>
+</svg>
