@@ -9,6 +9,7 @@
       @keyframes show{0%{opacity:0}1%{opacity:1}93%{opacity:1}94%{opacity:0}}
       .d1{animation-delay:.4s}.d2{animation-delay:1.6s}.d3{animation-delay:2.8s}.d4{animation-delay:4s}.d5{animation-delay:5.2s}.d6{animation-delay:6.6s}
       .cur{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+          @media (prefers-reduced-motion: reduce){.ln{animation:none;opacity:1}.cur{animation:none}}
     </style>
   </defs>
   <g filter="url(#sh)">
@@ -17,7 +18,7 @@
   <rect x="10" y="6" width="880" height="230" rx="12" fill="url(#scan)"/>
   <path d="M10 18a12 12 0 0 1 12-12h856a12 12 0 0 1 12 12v16H10z" fill="#1B1418"/>
   <circle cx="30" cy="20" r="5.5" fill="#A83B50"/><circle cx="48" cy="20" r="5.5" fill="#4a1c28"/><circle cx="66" cy="20" r="5.5" fill="#4a1c28"/>
-  <text x="84" y="24" class="mono" font-size="11" fill="#7d7268" style="font-size:11px">~/helen/open-research — zsh</text>
+  <text x="84" y="24" class="mono" font-size="11" fill="#897F76" style="font-size:11px">~/helen/open-research — zsh</text>
 
   <g class="mono">
     <text class="ln d1" x="32" y="66"><tspan fill="#E79AA6">❯</tspan> <tspan fill="#DFC684">cat ./open-research.md</tspan></text>

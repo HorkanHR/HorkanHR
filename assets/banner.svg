@@ -11,6 +11,7 @@
       .mono{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:14px}
       .cur{animation:blink 1.1s steps(1) infinite}
       @keyframes blink{50%{opacity:0}}
+          @media (prefers-reduced-motion: reduce){.cur{animation:none}}
     </style>
   </defs>
 
@@ -18,7 +19,7 @@
   <rect width="900" height="300" rx="12" fill="url(#scan)"/>
 
   <!-- Left: name block -->
-  <text x="44" y="78" class="sans" font-size="11" fill="#C25468">EVOLUTIONARY CELL &amp; GENOME BIOLOGY</text>
+  <text x="44" y="78" class="sans" font-size="11" fill="#C66073">EVOLUTIONARY CELL &amp; GENOME BIOLOGY</text>
   <text x="44" y="138" class="serif" font-size="52" fill="#E9DFC9">Helen R.</text>
   <text x="44" y="196" class="serif" font-size="52" fill="#E79AA6" filter="url(#glowRose)">Horkan</text>
   <text x="44" y="238" font-family="Georgia,serif" font-size="16" fill="#B8AC94">Stem cells, regeneration &amp; genome evolution</text>
@@ -29,7 +30,7 @@
     <rect width="420" height="208" rx="10" fill="#140F12" stroke="#4a1c28"/>
     <path d="M0 10a10 10 0 0 1 10-10h400a10 10 0 0 1 10 10v22H0z" fill="#1B1418"/>
     <circle cx="18" cy="16" r="5.5" fill="#A83B50"/><circle cx="36" cy="16" r="5.5" fill="#4a1c28"/><circle cx="54" cy="16" r="5.5" fill="#4a1c28"/>
-    <text x="72" y="20" class="mono" font-size="11" fill="#7d7268">~/helen — zsh</text>
+    <text x="72" y="20" class="mono" font-size="11" fill="#897F76">~/helen — zsh</text>
     <g class="mono">
       <text x="18" y="62"><tspan fill="#E79AA6">❯</tspan> <tspan fill="#DFC684" filter="url(#glowGold)">ls ./organisms</tspan></text>
       <text x="18" y="84" fill="#E9DFC9">Hydractinia/  Nematostella/  Podocoryna/</text>
