@@ -20,7 +20,7 @@
 
   <!-- Left: name block -->
   <text x="44" y="78" class="sans" font-size="11" fill="#C66073">EVOLUTIONARY CELL &amp; GENOME BIOLOGY</text>
-  <text x="44" y="138" class="serif" font-size="52" fill="#E9DFC9">Helen R.</text>
+  <text x="44" y="138" class="serif" font-size="52" fill="#E9DFC9">Dr Helen R.</text>
   <text x="44" y="196" class="serif" font-size="52" fill="#E79AA6" filter="url(#glowRose)">Horkan</text>
   <text x="44" y="238" font-family="Georgia,serif" font-size="16" fill="#B8AC94">Stem cells, regeneration &amp; genome evolution</text>
   <text x="44" y="262" font-family="Georgia,serif" font-size="16" fill="#B8AC94">in cnidarians · Stowers Institute · Wellcome ECA</text>
